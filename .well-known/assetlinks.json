@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.monirul.noor",
-        "sha256_cert_fingerprints": ["44:1E:33:C5:8A:FF:63:48:49:8D:88:BF:1A:34:0B:DA:FC:41:E3:3E:8F:0F:96:A0:27:AA:9E:1C:46:DC:92:75"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.monirul.noor",
+    "sha256_cert_fingerprints": [
+      "E0:E1:E5:43:BD:76:52:80:CC:6E:FB:55:02:BF:D9:A8:59:A1:D1:A9:7E:00:77:23:12:1D:9A:C1:21:C4:77:E6",
+      "44:1E:33:C5:8A:FF:63:48:49:8D:88:BF:1A:34:0B:DA:FC:41:E3:3E:8F:0F:96:A0:27:AA:9E:1C:46:DC:92:75"
+    ]
+  }
+}]

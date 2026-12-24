@@ -1,0 +1,5 @@
+/* শুধু ওয়েব ভার্সনে: অফলাইনে খোলা, আর এক সময়ে এক ট্যাব */
+if ('serviceWorker' in navigator) { const had = !!navigator.serviceWorker.controller; navigator.serviceWorker.register('sw.js').catch(() => { }); navigator.serviceWorker.addEventListener('controllerchange', () => { if (had && (typeof S === 'undefined' || !S || calm())) location.reload(); }); }
+const tabStop = () => { clearTimeout(syT); store = store0 = sync = async () => { }; document.body.innerHTML = '<div style="max-width:460px;margin:80px auto;padding:20px;text-align:center"><h2 style="margin-bottom:10px">হিসাব খাতা আরেকটা ট্যাবে খোলা আছে</h2><p style="margin-bottom:16px">হিসাব যেন এলোমেলো না হয়, তাই এক সময়ে এক ট্যাবে চলে। ওই ট্যাব বন্ধ করে এখানে আবার চাপুন।</p><button class="btn p" id="again">আবার খুলুন</button></div>'; document.getElementById('again').onclick = () => location.reload(); };
+const tabLock = n => navigator.locks.request('hishab-khata', { ifAvailable: true }, l => l ? new Promise(() => { }) : n ? void setTimeout(() => tabLock(n - 1), 250) : tabStop());
+if (navigator.locks) tabLock(4); // পাতা রিফ্রেশ করলে আগের তালা ছাড়তে একটু সময় লাগে
